@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat WebSocket</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <h1>Chat WebSocket</h1>
+        <div id="messages"></div>
+        <div id="typingIndicator"></div>
+        <div class="input-area">
+            <input
+                type="text"
+                id="messageInput"
+                placeholder="Escribe un mensaje..."
+            >
+            <input
+                type="file"
+                id="imageInput"
+                accept="image/*"
+            >
+            <button id="sendBtn">
+                Enviar
+            </button>
+        </div>
+    </div>
+    <script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
